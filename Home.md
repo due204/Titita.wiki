@@ -1,7 +1,7 @@
 Titita pretende ser un programa sat multi plataforma(GNU/Linux y Windows por el momento), súper sencillo orientado a los pequeños y medianos talleres de electrónica, con opciones básicas, bien simples, fáciles de comprender y utilizar en el día a día de las reparaciones electrónicas.
 
 Cargamos todos los datos que nos solicita el programa, los datos con un asterisco (*) son obligatorios, los demás son opcionales.
-Al terminar la carga de los datos pulsamos el botón "Guardar", los datos se guardaran en la base de daros MSQLite del programa y se nos preguntara si queremos imprimir la orden de reparación. Por el momento solamente crea el pfd de la orden y la visualiza en el navegador predeterminado.
+Al terminar la carga de los datos pulsamos el botón "Guardar", los datos se guardaran en la base de datos MSQLite del programa y se nos preguntara si queremos imprimir la orden de reparación. Por el momento solamente crea el pfd de la orden y la visualiza en el navegador predeterminado.
 
 Con el botón "Buscar" podemos hacer una búsqueda por numero de orden, apellido, numero de teléfono, tipo y marca en la base de datos del programa.
 
